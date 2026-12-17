@@ -1,0 +1,13 @@
+{
+  "name": "frontiernomad",
+  "description": "Free SEO and AI search skills for coding agents",
+  "owner": { "name": "Frontier Nomad", "url": "https://github.com/FrontierNomad" },
+  "plugins": [
+    {
+      "name": "ai-seo-skills",
+      "source": "./",
+      "description": "Check and fix how search engines and AI answers read your site: crawler access, technical SEO, schema, llms.txt, sitemaps, IndexNow and quotable pages.",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ai-seo-skills",
+  "version": "0.1.0",
+  "description": "Check and fix how search engines and AI answers read your site: crawler access, technical SEO, schema, llms.txt, sitemaps, IndexNow and quotable pages.",
+  "author": { "name": "Frontier Nomad", "url": "https://github.com/FrontierNomad" },
+  "homepage": "https://github.com/FrontierNomad/ai-seo-skills",
+  "repository": "https://github.com/FrontierNomad/ai-seo-skills",
+  "license": "MIT",
+  "keywords": ["seo", "ai-search", "aeo", "geo", "llms-txt", "schema", "indexnow", "claude-code"]
+}
